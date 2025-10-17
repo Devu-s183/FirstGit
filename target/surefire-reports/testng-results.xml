@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-16T22:06:23 IST" name="Surefire suite" finished-at="2025-10-16T22:06:31 IST" duration-ms="8434">
+    <groups>
+    </groups>
+    <test started-at="2025-10-16T22:06:23 IST" name="Surefire test" finished-at="2025-10-16T22:06:31 IST" duration-ms="8434">
+      <class name="DevTest.AutoTest">
+        <test-method signature="f()[pri:0, instance:DevTest.AutoTest@2ea6137]" started-at="2025-10-16T22:06:23 IST" name="f" finished-at="2025-10-16T22:06:31 IST" duration-ms="8265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+      </class> <!-- DevTest.AutoTest -->
+      <class name="DevTest.NewTest">
+        <test-method signature="testLogin1()[pri:0, instance:DevTest.NewTest@275710fc]" started-at="2025-10-16T22:06:31 IST" name="testLogin1" finished-at="2025-10-16T22:06:31 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin1 -->
+        <test-method signature="testLogin2()[pri:0, instance:DevTest.NewTest@275710fc]" started-at="2025-10-16T22:06:31 IST" name="testLogin2" finished-at="2025-10-16T22:06:31 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin2 -->
+      </class> <!-- DevTest.NewTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
